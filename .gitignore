@@ -1,0 +1,11 @@
+venv/
+/venv/
+data/
+data_descartadas/
+descartadas_revision/
+revision/
+videos/
+fotos_originales/
+respaldo_gris/
+*.keras
+__pycache__/
